@@ -1,5 +1,9 @@
 ipykernel
 ipywidgets
 matplotlib
+mlflow
 numpy
+pandas
 scikit-learn
+spacy
+unidecode
